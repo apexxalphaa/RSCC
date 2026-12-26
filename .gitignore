@@ -1,0 +1,13 @@
+node_modules/
+.env*
+!.env.example
+dist/
+.expo/
+coverage/
+
+# local demo / tooling
+.claude/
+DEMO_LOGINS.txt
+_demo.mjs
+_smoke*.mjs
+*.zip
